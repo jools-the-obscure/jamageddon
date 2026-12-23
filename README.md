@@ -1,3 +1,7 @@
+<img width="660" height="544" alt="1-title" src="https://github.com/user-attachments/assets/0510bcbd-4a1f-4072-96b6-4125def81413" />
+<img width="660" height="544" alt="2-orchard" src="https://github.com/user-attachments/assets/9312c396-457b-4cc8-94a2-e13fd2e13be7" />
+<img width="660" height="544" alt="3-harbour-by-night" src="https://github.com/user-attachments/assets/ac9ac102-7a5a-4e6e-836c-e8cf22784f20" />
+<img width="660" height="544" alt="4-christmas" src="https://github.com/user-attachments/assets/7d326c0d-68ff-4b15-a2a4-e2b8c0888438" />
 # Jamageddon, BBC Master 128
 
 It was called Windfall until step 12, and some files still are. By Jools the Obscure; Claude wrote the code. The name, version and credit all come from `tools/release.py`, which also writes the readme that goes out with the disc.
